@@ -55,15 +55,15 @@ button[disabled]{opacity:.6;cursor:wait}
     <div class="k">Pré-diagnóstico</div>
     <h1>Link <em>expirado</em></h1>
     <p>Não encontrei a sua reunião por este link. Me chame no WhatsApp que eu te mando outro.</p>
-    <a href="https://wa.me/5581991082411" style="text-decoration:none"><button class="p">Falar com o Otto no WhatsApp</button></a>
+    <a href="https://wa.me/5581994398266" style="text-decoration:none"><button class="p">Falar com a Dedikar no WhatsApp</button></a>
   </section>
 
   <section id="feito" class="hide">
     <div class="ok">✅</div>
     <h1>Tudo <em>pronto</em>!</h1>
     <p id="feitoTxt">Recebi suas respostas. Vou chegar na reunião já com o caminho desenhado para a sua empresa, para o nosso tempo render em decisão e não em perguntas.</p>
-    <p>Qualquer coisa antes, é só me chamar: <a href="https://wa.me/5581991082411" style="color:var(--cyan)">(81) 99108-2411</a>.</p>
-    <p style="margin-top:18px">Até breve,<br><b style="color:#fff">Otto Gurgel</b> · Dedikar IA</p>
+    <p>Qualquer coisa antes, é só me chamar: <a href="https://wa.me/5581994398266" style="color:var(--cyan)">(81) 99439-8266</a>.</p>
+    <p style="margin-top:18px">Até breve,<br><b style="color:#fff">Equipe Dedikar IA</b></p>
   </section>
 
   <form id="f" class="hide" onsubmit="return false">
@@ -265,7 +265,7 @@ button[disabled]{opacity:.6;cursor:wait}
     });
     var b = $('avancar'); b.disabled = true; b.textContent = 'Enviando…';
     rpc('pre_diag_responder', { p_ref: D, p_k: K, p_r: body }).then(function(){ show('feito'); })
-      .catch(function(){ b.disabled = false; b.textContent = 'Enviar respostas'; $('err').textContent = 'Não consegui enviar. Tente de novo ou me chame no WhatsApp (81) 99108-2411.'; });
+      .catch(function(){ b.disabled = false; b.textContent = 'Enviar respostas'; $('err').textContent = 'Não consegui enviar. Tente de novo ou me chame no WhatsApp (81) 99439-8266.'; });
   };
 
   if (!D || !K) { show('invalido'); return; }
