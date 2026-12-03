@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reativa ao vivo · 17/12 às 19h30 · Dedikar IA</title>
+<meta name="description" content="Apresentação ao vivo e online da Reativa, da Dedikar IA: como trazer de volta os clientes que já compraram de você. Quinta, 17/12, às 19h30, pelo Google Meet. Inscrição sem custo.">
+<meta property="og:title" content="Reativa ao vivo · quinta, 17/12, às 19h30">
+<meta property="og:description" content="Como trazer de volta os clientes que já compraram de você. Apresentação online da Dedikar IA. Inscrição sem custo.">
+<meta property="og:image" content="https://materiais.dedikaria.com.br/logo.png">
+<link rel="icon" href="/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2QG5477V5S"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-2QG5477V5S');gtag('config','AW-18493063051');</script>
+<style>
+:root{--bg:#060f24;--panel:#0b1a38;--ink:#eaf3ff;--mute:#9db0cf;--line:#1b3260;--cyan:#16bfe3;--cyan2:#5fdcf5;--roxo:#9b8cff;--verde:#25d366}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.12;margin:0;text-wrap:balance}
+a{color:var(--cyan2)}
+.grad{background:linear-gradient(90deg,var(--cyan2),#3b7bff 55%,var(--roxo));-webkit-background-clip:text;background-clip:text;color:transparent}
+#net{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.5}
+.wrap{position:relative;z-index:1;max-width:1140px;margin:0 auto;padding:0 max(4vw,16px)}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 0}
+.brand{display:flex;gap:10px;align-items:center;text-decoration:none;color:var(--ink)}
+.logo{width:42px;height:42px;border-radius:9px;background:#fff url(/logo.png) center/86% no-repeat;flex:none}
+.brand b{font:700 21px Sora,sans-serif}.brand small{display:block;color:var(--mute);font-size:12px}
+.tag{font-size:13px;font-weight:700;color:#04223a;background:var(--cyan);padding:6px 12px;border-radius:99px;white-space:nowrap}
+.mono{font:600 13px/1.2 ui-monospace,Menlo,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan2)}
+.hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:36px;align-items:start;padding:18px 0 44px}
+.hero h1{font-size:clamp(34px,5vw,56px);margin:12px 0 0}
+.lead{color:var(--mute);font-size:18px;max-width:60ch;margin:18px 0 0}
+.quando{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0}
+.quando span{display:flex;align-items:center;gap:8px;background:rgba(11,26,56,.9);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-weight:600}
+.cont{display:flex;gap:10px;margin:20px 0 0}
+.cont div{background:rgba(11,26,56,.9);border:1px solid var(--line);border-radius:12px;padding:10px 0;width:74px;text-align:center}
+.cont b{display:block;font:700 26px Sora,sans-serif;color:#7fe6ff}.cont small{color:var(--mute);font-size:12px}
+.pts{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}
+.pts li{padding-left:28px;position:relative}.pts li::before{content:"";position:absolute;left:0;top:7px;width:14px;height:14px;border-radius:4px;background:var(--cyan)}
+.form{background:rgba(11,26,56,.96);border:1px solid var(--line);border-radius:18px;padding:22px}
+.form h2{font-size:23px}.form p{color:var(--mute);font-size:14.5px;margin:6px 0 14px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{display:block;font-size:13.5px;color:var(--mute);margin-bottom:5px}
+input,select{width:100%;min-height:46px;border-radius:10px;border:1px solid var(--line);background:#071430;color:var(--ink);padding:10px 12px;font:inherit;font-size:16px}
+input:focus-visible,select:focus-visible,.btn:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.f{margin-bottom:12px}
+.ck{display:flex;gap:10px;font-size:13.5px;color:var(--mute);align-items:flex-start;margin:6px 0 14px}.ck input{width:20px;min-height:20px;margin-top:2px}
+.btn{display:grid;place-items:center;width:100%;min-height:52px;border:0;border-radius:12px;background:var(--cyan);color:#04223a;font:700 17px Inter,sans-serif;cursor:pointer;text-decoration:none;text-align:center;padding:10px 14px}
+.btn.zap{background:var(--verde);color:#04210f}.btn.alt{background:transparent;border:1px solid var(--cyan);color:var(--cyan2)}
+.btn:disabled{opacity:.6}
+.stack{display:grid;gap:10px;margin-top:14px}
+.err{color:#ff8b8b;font-size:14px;min-height:20px;margin-top:8px}
+.note{font-size:13px;color:var(--mute)}
+.inscritos{margin-top:12px;font-size:14px;color:#cfe3ff}
+.vagas{display:flex;align-items:center;gap:10px;font-size:14px;color:#cfe3ff;margin:4px 0 14px}
+.barra{flex:1;height:8px;border-radius:9px;background:#14284f;overflow:hidden}.barra i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--cyan),#3b7bff);transition:width .8s}
+.hide{display:none!important}
+.sec{padding:46px 0;border-top:1px solid var(--line)}
+.sec h2{font-size:clamp(26px,3.2vw,38px);margin:10px 0 18px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:rgba(11,26,56,.9);border:1px solid var(--line);border-radius:14px;padding:18px}.card h3{font-size:17px;margin-bottom:8px}.card p{margin:0;color:var(--mute)}
+.n{font:700 14px Sora,sans-serif;color:#04223a;background:var(--cyan);width:30px;height:30px;border-radius:50%;display:grid;place-items:center;margin-bottom:10px}
+.nichos{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}.nichos span{font-size:13px;padding:5px 11px;border-radius:99px;border:1px solid var(--line);color:var(--mute)}
+.box{border:1px solid var(--cyan);border-radius:14px;padding:16px 18px;background:linear-gradient(135deg,rgba(10,31,77,.9),rgba(13,59,115,.9))}
+details{border-top:1px solid var(--line);padding:14px 0}summary{cursor:pointer;font-weight:600;min-height:28px}details p{color:var(--mute);margin:8px 0 0}
+footer{border-top:1px solid var(--line);padding:22px 0 30px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-size:13px;color:var(--mute)}
+.aovivo{display:inline-flex;align-items:center;gap:8px;color:#ff8b8b;font-weight:700}.aovivo::before{content:"";width:10px;height:10px;border-radius:50%;background:#ff4d4d;animation:pis 1.2s infinite}
+@keyframes pis{50%{opacity:.25}}
+@media(max-width:880px){.hero,.cols{grid-template-columns:minmax(0,1fr)}}
+.so-cel{display:none}
+@media(max-width:880px){.so-cel{display:grid}}
+@media(max-width:480px){.g2{grid-template-columns:minmax(0,1fr)}.cont div{width:64px}.tag{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="net" aria-hidden="true"></canvas>
+<div class="wrap">
+<header><a class="brand" href="https://dedikaria.com.br"><span class="logo" role="img" aria-label="Dedikar IA"></span><span><b>Reativa <span class="grad">ao vivo</span></b><small>por Dedikar IA</small></span></a><span class="tag" id="tag">Quinta, 17/12 · 19h30</span></header>
+
+<section class="hero">
+<div>
+<div class="mono" id="kicker">— Apresentação online · inscrição sem custo</div>
+<h1>O cliente que já comprou de você <span class="grad">pode voltar este mês.</span></h1>
+<p class="lead">Manutenção vencida, retorno esquecido, orçamento que ficou parado. Numa apresentação ao vivo de 1 hora, eu mostro a Reativa funcionando: o sistema que encontra esses clientes na sua carteira e conversa com cada um no WhatsApp, com a sua aprovação.</p>
+<a class="btn so-cel" href="#caixa" id="cta_cel" style="margin-top:20px">Quero participar ao vivo</a>
+<div class="quando" id="quando"><span>📅 Quinta, 17 de dezembro</span><span>🕐 19h30 (Brasília)</span><span>🎥 Google Meet</span></div>
+<div class="cont" id="cont" aria-label="Contagem regressiva"><div><b id="cd">0</b><small>dias</small></div><div><b id="ch">0</b><small>horas</small></div><div><b id="cm">0</b><small>min</small></div></div>
+<ul class="pts">
+<li>Onde está o dinheiro parado na carteira de quem vive de cliente que volta.</li>
+<li>A Reativa funcionando, com telas reais: da planilha de clientes à conversa no WhatsApp.</li>
+<li>Perguntas ao vivo. No final, as condições de cliente fundador (50 vagas).</li>
+</ul>
+<div class="nichos"><span>Climatização</span><span>Oficinas</span><span>Estética</span><span>Pousadas</span><span>Energia solar</span><span>Outros serviços</span></div>
+</div>
+
+<div class="form" id="caixa">
+<!-- 1) Inscrição na apresentação -->
+<section id="m_insc">
+<h2>Garanta o seu lugar</h2>
+<p>Inscrição sem custo. O link da sala chega no seu e-mail e no grupo do WhatsApp do evento.</p>
+<form id="fi" novalidate>
+<div class="f"><label for="i_nome">Seu nome</label><input id="i_nome" autocomplete="name"></div>
+<div class="g2"><div class="f"><label for="i_whats">WhatsApp com DDD</label><input id="i_whats" inputmode="tel" autocomplete="tel" placeholder="(81) 9xxxx-xxxx"></div>
+<div class="f"><label for="i_email">E-mail</label><input id="i_email" type="email" autocomplete="email"></div></div>
+<div class="g2"><div class="f"><label for="i_emp">Empresa</label><input id="i_emp" autocomplete="organization"></div>
+<div class="f"><label for="i_seg">Segmento</label><select id="i_seg"><option value="">Escolha</option><option>Climatização</option><option>Oficina mecânica</option><option>Estética</option><option>Pousada ou hotel</option><option>Energia solar</option><option>Outro serviço</option></select></div></div>
+<label class="ck"><input type="checkbox" id="i_ok"> Autorizo a Dedikar IA a falar comigo por e-mail e WhatsApp sobre a apresentação e a Reativa. Posso pedir para sair quando quiser.</label>
+<button class="btn" id="i_btn">Quero participar ao vivo</button>
+<div class="err" id="i_err" role="alert"></div>
+</form>
+<div class="inscritos hide" id="inscritos"></div>
+</section>
+
+<!-- 2) Obrigado -->
+<section id="m_ok" class="hide" aria-live="polite">
+<div class="mono">— Inscrição confirmada</div>
+<h2 style="margin-top:8px">Te vejo na quinta, <span id="nm"></span></h2>
+<p style="color:var(--ink)">Falta só um passo: entre no grupo do evento. É por lá que chegam o link da sala, os lembretes e três conteúdos curtos antes da apresentação.</p>
+<div class="stack">
+<a class="btn zap" id="b_grupo" target="_blank" rel="noopener">Entrar no grupo do WhatsApp</a>
+<a class="btn alt" id="b_agenda" target="_blank" rel="noopener">📅 Salvar na minha agenda</a>
+</div>
+<p class="note" style="margin-top:14px">O e-mail de confirmação, com o link da sala, chega em alguns minutos. Se não aparecer, olhe a caixa de promoções.</p>
+</section>
+
+<!-- 3) Ao vivo -->
+<section id="m_live" class="hide">
+<div class="aovivo">Estamos ao vivo</div>
+<h2 style="margin-top:8px">A apresentação começou</h2>
+<p>Entre pela sala do Google Meet. Se pedir para aguardar, é só um instante.</p>
+<div class="stack"><a class="btn" id="b_meet" target="_blank" rel="noopener">🎥 Entrar na sala agora</a>
+<a class="btn alt" href="#fi" id="b_ainda">Ainda não me inscrevi</a></div>
+</section>
+
+<!-- 4) Vendas de fundador -->
+<section id="m_venda" class="hide">
+<div class="mono">— Clientes fundadores · vagas abertas</div>
+<h2 style="margin-top:8px">Garanta a sua vaga de fundador</h2>
+<div class="vagas"><span class="txt" id="v_txt">Carregando vagas…</span><span class="barra"><i id="v_bar"></i></span></div>
+<div class="box" style="margin-bottom:14px"><b style="font:700 28px Sora,sans-serif;color:#7fe6ff">R$ 197</b> <span style="color:#b8d7ff">no 1º mês</span><div class="note" style="color:#b8d7ff">Depois, R$ 297/mês (preço de tabela). Implantação padrão isenta. Você só paga quando a sua conta for liberada. O WhatsApp é contratado e pago pela sua empresa. Cancelamento sem multa.</div></div>
+<form id="fv" novalidate>
+<div class="f"><label for="v_nome">Seu nome</label><input id="v_nome" autocomplete="name"></div>
+<div class="g2"><div class="f"><label for="v_whats">WhatsApp com DDD</label><input id="v_whats" inputmode="tel" autocomplete="tel"></div>
+<div class="f"><label for="v_email">E-mail</label><input id="v_email" type="email" autocomplete="email"></div></div>
+<div class="g2"><div class="f"><label for="v_emp">Empresa</label><input id="v_emp" autocomplete="organization"></div>
+<div class="f"><label for="v_seg">Segmento</label><select id="v_seg"><option value="">Escolha</option><option>Climatização</option><option>Oficina mecânica</option><option>Estética</option><option>Pousada ou hotel</option><option>Energia solar</option><option>Outro serviço</option></select></div></div>
+<label class="ck"><input type="checkbox" id="v_ok"> Quero reservar a minha vaga de cliente fundador da Reativa e autorizo a Dedikar IA a falar comigo por e-mail e WhatsApp.</label>
+<button class="btn" id="v_btn">Reservar minha vaga de fundador</button>
+<div class="err" id="v_err" role="alert"></div>
+</form>
+<p class="note" style="margin-top:10px">As vagas são contadas pelo nosso sistema. As vendas fecham no domingo, 20/12, às 23h59, ou antes, se as 50 vagas acabarem.</p>
+</section>
+<section id="m_vok" class="hide" aria-live="polite">
+<div class="mono">— Vaga reservada</div>
+<h2 style="margin-top:8px">Bem-vindo aos fundadores, <span id="vnm"></span></h2>
+<p style="color:var(--ink)">A sua vaga está guardada. Em até 1 dia útil a nossa equipe chama você no WhatsApp para combinar a liberação da conta. A cobrança só acontece quando a conta for liberada.</p>
+<a class="btn zap" href="https://wa.me/5581994398266?text=Ol%C3%A1!%20Reservei%20minha%20vaga%20de%20fundador%20da%20Reativa" target="_blank" rel="noopener">Falar com a Dedikar no WhatsApp</a>
+</section>
+
+<!-- 5) Encerrado -->
+<section id="m_fim" class="hide">
+<div class="mono">— Vendas encerradas</div>
+<h2 style="margin-top:8px">As vagas de fundador fecharam</h2>
+<p>Quer entrar na lista de espera da próxima turma?</p>
+<a class="btn zap" href="https://wa.me/5581994398266?text=Ol%C3%A1!%20Quero%20entrar%20na%20lista%20de%20espera%20da%20Reativa" target="_blank" rel="noopener">Entrar na lista de espera</a>
+</section>
+</div>
+</section>
+</div>
+
+<div class="wrap">
+<section class="sec">
+<div class="mono">— Para quem é</div>
+<h2>Para quem vive de <span class="grad">cliente que volta.</span></h2>
+<div class="cols">
+<div class="card"><div class="n">1</div><h3>A carteira está parada</h3><p>Você tem anos de clientes numa planilha, no caderno ou no sistema, e ninguém tem tempo de chamar cada um de volta.</p></div>
+<div class="card"><div class="n">2</div><h3>A equipe está na rua</h3><p>Na alta temporada, todo mundo está atendendo. O cliente antigo só lembra de você quando o problema aparece, e às vezes chama o concorrente.</p></div>
+<div class="card"><div class="n">3</div><h3>Você quer previsibilidade</h3><p>Manutenção, revisão e retorno no prazo certo viram receita que se repete, em vez de depender só de cliente novo.</p></div>
+</div>
+</section>
+<section class="sec">
+<div class="mono">— Quem apresenta</div>
+<h2>Otto Gurgel, <span class="grad">Dedikar IA</span></h2>
+<p class="lead" style="margin-top:0">Consultor de gestão e fundador da Dedikar IA, empresa de Pernambuco que implanta sistemas e agentes de IA em pequenas e médias empresas. A gente entende a sua rotina antes de propor qualquer sistema.</p>
+</section>
+<section class="sec"><h2 style="font-size:28px">Perguntas frequentes</h2>
+<details><summary>A apresentação tem custo?</summary><p>Não. A inscrição é sem custo. No final, quem quiser pode reservar uma das 50 vagas de cliente fundador da Reativa.</p></details>
+<details><summary>Vai ter gravação?</summary><p>A gravação fica disponível por pouco tempo para os inscritos, no grupo do evento. O melhor é assistir ao vivo, porque as perguntas são respondidas na hora.</p></details>
+<details><summary>Preciso instalar alguma coisa?</summary><p>Não. É pelo Google Meet: abre no navegador do computador ou no aplicativo do celular.</p></details>
+<details><summary>Serve para o meu segmento?</summary><p>Serve para qualquer empresa que precisa trazer o cliente de volta: climatização, oficinas, estética, pousadas, energia solar e outros serviços com retorno, manutenção ou recompra.</p></details>
+<details><summary>Quanto custa a Reativa?</summary><p>Para os 50 fundadores: R$ 197 no 1º mês e, depois, R$ 297/mês (preço de tabela), com implantação padrão isenta. Você só paga quando a conta for liberada e pode cancelar sem multa. O WhatsApp é contratado e pago pela sua empresa.</p></details>
+</section>
+<footer><span class="logo" style="width:32px;height:32px" role="img" aria-label="Dedikar IA"></span><span>Desenvolvido por Dedikar Negócios · CNPJ 53.956.977/0001-43 · Todos os direitos reservados.<br>contato@dedikaria.com.br · (81) 99439-8266 · <a href="https://dedikaria.com.br">dedikaria.com.br</a></span></footer>
+</div>
+
+<script>
+{
+const API='https://otgdltjieatubbkuhpoj.supabase.co/rest/v1/rpc/';
+const KEY='sb_publishable_R9fbFwG2aZi0oSBZyJHImQ_H1B5595g'; // chave pública (publishable), a mesma dos materiais
+const H={'Content-Type':'application/json','apikey':KEY};
+const MEET='https://meet.google.com/ghm-eugf-fnb';
+const GRUPO='https://chat.whatsapp.com/FCXS2oOlIyj2u0z5zLt7jW';
+const INICIO=Date.parse('2026-12-17T19:30:00-03:00');
+const LIVE_DE=Date.parse('2026-12-17T19:15:00-03:00');
+const VENDA_DE=Date.parse('2026-12-17T20:15:00-03:00');
+const FIM=Date.parse('2026-12-20T23:59:59-03:00');
+const AGENDA='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Reativa ao vivo · Dedikar IA')+'&dates=20261217T223000Z/20261217T234500Z&details='+encodeURIComponent('Apresentação ao vivo da Reativa, da Dedikar IA.\nSala: '+MEET+'\nGrupo do evento: '+GRUPO)+'&location='+encodeURIComponent(MEET);
+const $=id=>document.getElementById(id);
+const q=new URLSearchParams(location.search);
+const ORIG={s:q.get('utm_source')||'site',m:q.get('utm_medium')||'pagina',c:q.get('utm_campaign')||'reativa-aovivo'};
+$('b_grupo').href=GRUPO;$('b_agenda').href=AGENDA;$('b_meet').href=MEET;
+const modos=['m_insc','m_ok','m_live','m_venda','m_vok','m_fim'];
+const mostra=m=>modos.forEach(x=>$(x).classList.toggle('hide',x!==m));
+function fase(){const t=Number(q.get('t'))||Date.now();const f=q.get('modo');if(f)return f;
+ if(t>=FIM)return 'fim';if(t>=VENDA_DE)return 'venda';if(t>=LIVE_DE)return 'live';return 'insc'}
+let F=fase();
+function aplicar(){
+ if(F==='fim'){mostra('m_fim');$('cta_cel').classList.add('hide');$('tag').textContent='Vendas encerradas';$('cont').classList.add('hide')}
+ else if(F==='venda'){mostra('m_venda');$('quando').classList.add('hide');$('cta_cel').textContent='Reservar minha vaga de fundador';$('tag').textContent='Vagas de fundador abertas';$('kicker').textContent='— Clientes fundadores · vendas até 20/12';$('cont').classList.add('hide');vagas()}
+ else if(F==='live'){mostra('m_live');$('cta_cel').textContent='Entrar na sala agora';$('tag').textContent='Ao vivo agora';$('cont').classList.add('hide')}
+ else{mostra('m_insc')}}
+aplicar();
+$('b_ainda').addEventListener('click',e=>{e.preventDefault();mostra('m_insc')});
+function relogio(){const ms=Math.max(0,INICIO-Date.now());$('cd').textContent=Math.floor(ms/864e5);$('ch').textContent=Math.floor(ms/36e5)%24;$('cm').textContent=Math.floor(ms/6e4)%60;
+ if(F==='insc'&&ms===0&&!q.get('modo')){F=fase();aplicar()}}
+relogio();setInterval(relogio,30000);
+fetch(API+'aovivo_inscritos',{method:'POST',headers:H,body:'{}'}).then(r=>r.ok?r.json():null).then(n=>{if(typeof n==='number'&&n>=15){$('inscritos').textContent='👥 '+n+' empresários já se inscreveram';$('inscritos').classList.remove('hide')}}).catch(()=>{});
+function vagas(){fetch(API+'programa_vagas_status',{method:'POST',headers:H,body:'{}'}).then(r=>r.ok?r.json():[]).then(l=>{const v=(l||[]).find(x=>x.oferta==='reativa');if(!v)return;
+ if(!v.ativo||v.disponiveis<=0){$('v_txt').innerHTML='<b style="color:#ffb4b4">Vagas encerradas</b>';$('v_bar').style.width='100%';$('v_btn').disabled=true;$('v_btn').textContent='Vagas encerradas'}
+ else{$('v_txt').textContent=v.disponiveis+' de '+v.limite+' vagas disponíveis';$('v_bar').style.width=Math.round(100*v.reservadas/v.limite)+'%'}}).catch(()=>{$('v_txt').textContent='Vagas limitadas'})}
+setInterval(()=>{if(F==='venda')vagas()},60000);
+function enviar(p,isca,pagina,ok){
+ const form=$(p==='i'?'fi':'fv'),btn=$(p+'_btn'),rot=btn.textContent;
+ form.addEventListener('submit',ev=>{ev.preventDefault();const err=$(p+'_err');err.textContent='';
+  const nome=$(p+'_nome').value.trim(),email=$(p+'_email').value.trim().toLowerCase(),empresa=$(p+'_emp').value.trim(),seg=$(p+'_seg').value;let tel=$(p+'_whats').value.replace(/\D/g,'');
+  if(nome.length<2)return err.textContent='Escreva o seu nome.';
+  if(tel.length<10||tel.length>13)return err.textContent='Coloque o WhatsApp com DDD.';
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email))return err.textContent='Confira o e-mail.';
+  if(empresa.length<2)return err.textContent='Diga o nome da empresa.';
+  if(!seg)return err.textContent='Escolha o segmento.';
+  if(!$(p+'_ok').checked)return err.textContent='Marque a autorização para falarmos com você.';
+  if(tel.length<=11)tel='55'+tel;
+  btn.disabled=true;btn.textContent='Enviando...';
+  const extra={empresa,segmento:seg,produto_interesse:'Reativa',utm_source:ORIG.s,utm_medium:ORIG.m,utm_campaign:ORIG.c,pagina};
+  fetch(API+'instagram_registrar_lead',{method:'POST',headers:H,body:JSON.stringify({p_nome:nome,p_telefone:'+'+tel,p_email:email,p_isca:isca,p_extra:extra})})
+  .then(r=>{if(!r.ok)return r.text().then(t=>{throw new Error(t)});
+   try{gtag('event','generate_lead',{form:pagina});gtag('event','conversion',{send_to:'AW-18493063051/FgWvCJrn-48dEIv_lvJE'})}catch(e){}
+   ok(nome.split(/\s+/)[0])})
+  .catch(e=>{const t=String(e&&e.message||'');
+   if(/esgotad/.test(t)){err.textContent='As vagas acabaram de encerrar. Chame no WhatsApp (81) 99439-8266 para entrar na lista de espera.';vagas()}
+   else if(/email/.test(t))err.textContent='Confira o e-mail.';else if(/telefone/.test(t))err.textContent='Confira o WhatsApp com DDD.';
+   else if(/limite/.test(t))err.textContent='Muitas inscrições agora. Tente de novo em alguns minutos ou chame no WhatsApp (81) 99439-8266.';
+   else err.textContent='Não consegui enviar agora. Tente de novo ou chame no WhatsApp (81) 99439-8266.'})
+  .finally(()=>{if(!btn.textContent.startsWith('Vagas')){btn.disabled=false;btn.textContent=rot}})})}
+enviar('i','AOVIVO','reativa-aovivo',n=>{$('nm').textContent=n+'.';mostra('m_ok');$('caixa').scrollIntoView({behavior:'smooth',block:'start'})});
+enviar('v','REATIVA','reativa-fundador',n=>{$('vnm').textContent=n+'.';mostra('m_vok');vagas()});
+const cv=$('net'),cx=cv.getContext('2d');let P=[];
+const size=()=>{const r=devicePixelRatio;cv.width=innerWidth*r;cv.height=innerHeight*r;P=Array.from({length:Math.min(60,Math.floor(innerWidth/20))},()=>({x:Math.random()*cv.width,y:Math.random()*cv.height,vx:(Math.random()-.5)*.25,vy:(Math.random()-.5)*.25}))};
+size();addEventListener('resize',size);
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const frame=()=>{const d=devicePixelRatio,L=120*d;cx.clearRect(0,0,cv.width,cv.height);for(const p of P){if(!still){p.x+=p.vx*d;p.y+=p.vy*d;if(p.x<0||p.x>cv.width)p.vx*=-1;if(p.y<0||p.y>cv.height)p.vy*=-1}cx.fillStyle='rgba(22,191,227,.55)';cx.beginPath();cx.arc(p.x,p.y,1.6*d,0,7);cx.fill()}
+for(let i=0;i<P.length;i++)for(let j=i+1;j<P.length;j++){const a=P[i],b=P[j],q2=Math.hypot(a.x-b.x,a.y-b.y);if(q2<L){cx.strokeStyle=`rgba(22,191,227,${.16*(1-q2/L)})`;cx.lineWidth=d;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke()}}if(!still)requestAnimationFrame(frame)};frame();
+}
+</script>
+</body>
+</html>
