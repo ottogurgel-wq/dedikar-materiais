@@ -248,8 +248,9 @@ footer{border-top:1px solid var(--line);padding:24px 0 34px;display:flex;gap:12p
 <section id="m_venda" class="hide">
 <div class="mono" style="color:var(--am)">[ Clientes fundadores · vagas abertas ]</div>
 <h2>Garanta a sua vaga de fundador</h2>
-<div class="vagas"><span class="txt" id="v_txt">Carregando vagas…</span><span class="barra"><i id="v_bar"></i></span></div>
-<div class="preco"><b>R$ 197</b> <span>/mês nos 12 primeiros meses</span><div class="note" style="margin-top:6px">Depois, R$ 297/mês (preço de tabela). Sem implantação: o sistema é plug and play. Você só paga quando a sua conta for liberada. O WhatsApp é contratado e pago pela sua empresa. Cancelamento sem multa.</div></div>
+<div class="vagas"><span class="txt"><span id="v_txt">Carregando vagas…</span><span id="v_bres"></span></span><span class="barra"><i id="v_bar"></i></span></div>
+<div class="preco"><b>R$ 197</b> <span>/mês nos 12 primeiros meses</span><div class="note" style="margin-top:6px">Depois, R$ 297 por mês (preço de tabela). Ativação padrão da conta incluída, sem taxa. 1 usuário incluído; usuário adicional: R$ 29,90 por mês. Você só paga quando a sua conta for liberada. O WhatsApp é contratado e pago pela sua empresa. Cancelamento sem multa.</div></div>
+<div id="v_bonus" class="hide" role="status" style="margin:14px 0 4px;padding:12px 16px;border-radius:12px;border:1px solid rgba(255,190,90,.45);background:rgba(255,190,90,.10);color:#ffe2b0;font-weight:600"></div>
 <form id="fv" novalidate>
 <div class="f"><label for="v_nome">Seu nome</label><input id="v_nome" autocomplete="name"></div>
 <div class="g2"><div class="f"><label for="v_whats">WhatsApp com DDD</label><input id="v_whats" inputmode="tel" autocomplete="tel"></div>
@@ -324,7 +325,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 34px;display:flex;gap:12p
 <details><summary>Vai ter gravação?</summary><p>A gravação fica disponível por pouco tempo para os inscritos, no grupo do evento. O melhor é assistir ao vivo, porque as perguntas são respondidas na hora.</p></details>
 <details><summary>Preciso instalar alguma coisa?</summary><p>Não. É pelo Google Meet: abre no navegador do computador ou no aplicativo do celular.</p></details>
 <details><summary>Serve para o meu segmento?</summary><p>Serve para qualquer empresa que precisa trazer o cliente de volta: climatização, oficinas, estética, pousadas, energia solar e outros serviços com retorno, manutenção ou recompra.</p></details>
-<details><summary>Quanto custa a Reativa?</summary><p>Para os 50 fundadores: R$ 197/mês nos 12 primeiros meses e, depois, R$ 297/mês (preço de tabela), sem implantação, porque o sistema é plug and play. Você só paga quando a conta for liberada e pode cancelar sem multa. O WhatsApp é contratado e pago pela sua empresa.</p></details>
+<details><summary>Quanto custa a Reativa?</summary><p>Para os 50 fundadores: R$ 197 por mês nos 12 primeiros meses e, depois, R$ 297 por mês (preço de tabela). A ativação padrão da conta está incluída, sem taxa, e a conta vem com 1 usuário (usuário adicional: R$ 29,90 por mês). Você só paga quando a conta for liberada e pode cancelar sem multa. O WhatsApp é contratado e pago pela sua empresa.</p></details>
 </div>
 </section>
 
@@ -371,9 +372,16 @@ function relogio(){const ms=Math.max(0,INICIO-Date.now());$('cd').textContent=Ma
  if(F==='insc'&&ms===0&&!q.get('modo')){F=fase();aplicar()}}
 relogio();setInterval(relogio,30000);
 fetch(API+'aovivo_inscritos',{method:'POST',headers:H,body:'{}'}).then(r=>r.ok?r.json():null).then(n=>{if(typeof n==='number'&&n>=15){$('inscritos').textContent=n+' empresários já se inscreveram';$('inscritos').classList.remove('hide')}}).catch(()=>{});
-function vagas(){fetch(API+'programa_vagas_status',{method:'POST',headers:H,body:'{}'}).then(r=>r.ok?r.json():[]).then(l=>{const v=(l||[]).find(x=>x.oferta==='reativa');if(!v)return;
+const BONUS_ATE=Date.parse('2026-12-17T23:59:59-03:00');
+const BT=x=>decodeURIComponent(escape(atob(x)));
+// faixa temporária da fase de venda (relógio real)
+function bonus(res){const el=$('v_bonus'),c=$('v_bres');if(!el||!c)return;const n=Date.now();
+ if(F!=='venda'||n<VENDA_DE||n>BONUS_ATE){el.classList.add('hide');c.textContent='';return}
+ const r=res==null?null:Math.max(0,20-res);el.classList.remove('hide');
+ el.textContent=BT(r===0?'QXMgMjAgdmFnYXMgY29tIGLDtG51cyBkZSBob2plIGrDoSBmb3JhbSByZXNlcnZhZGFzLg==':'U8OzIGhvamU6IGFzIDIwIHByaW1laXJhcyByZXNlcnZhcyBwYWdhbSBSJCA5OCw1MCBuYSBwcmltZWlyYSBtZW5zYWxpZGFkZS4=');c.textContent=r?' · '+r+BT('IGRlIDIwIGNvbSBiw7RudXM='):''}
+function vagas(){fetch(API+'programa_vagas_status',{method:'POST',headers:H,body:'{}'}).then(r=>r.ok?r.json():[]).then(l=>{const v=(l||[]).find(x=>x.oferta==='reativa');if(!v){bonus(null);return}bonus(v.reservadas);
  if(!v.ativo||v.disponiveis<=0){$('v_txt').innerHTML='<b style="color:#ffb4b4">Vagas encerradas</b>';$('v_bar').style.width='100%';$('v_btn').disabled=true;$('v_btn').textContent='Vagas encerradas'}
- else{$('v_txt').textContent=v.disponiveis+' de '+v.limite+' vagas disponíveis';$('v_bar').style.width=Math.round(100*v.reservadas/v.limite)+'%'}}).catch(()=>{$('v_txt').textContent='Vagas limitadas'})}
+ else{$('v_txt').textContent=v.disponiveis+' de '+v.limite+' vagas disponíveis';$('v_bar').style.width=Math.round(100*v.reservadas/v.limite)+'%'}}).catch(()=>{$('v_txt').textContent='Vagas limitadas';bonus(null)})}
 setInterval(()=>{if(F==='venda')vagas()},60000);
 function enviar(p,isca,pagina,ok){
  const form=$(p==='i'?'fi':'fv'),btn=$(p+'_btn'),rot=btn.textContent;
