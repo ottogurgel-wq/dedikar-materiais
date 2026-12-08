@@ -124,6 +124,8 @@ input::placeholder{color:#4d5466}
 .preco{border-radius:16px;padding:18px 20px;background:var(--p2);border:1px solid var(--line);margin-bottom:16px}
 .preco b{font:700 34px 'JetBrains Mono',monospace;color:var(--am)}.preco span{color:var(--mute)}
 .hide{display:none!important}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{font:inherit;font-size:14px;padding:9px 13px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--ink);cursor:pointer}.chips button.on{border-color:var(--cy);background:rgba(56,217,236,.14);color:#fff}
+.bonus{font-size:14px;line-height:1.45;margin:0 0 14px;padding:11px 13px;border-radius:12px;border:1px dashed rgba(241,191,121,.5);background:rgba(241,191,121,.07)}
 .aovivo{display:inline-flex;align-items:center;gap:9px;color:#ff8b8b;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase}
 /* seções */
 .sec{padding:76px 0;border-top:1px solid var(--line)}
@@ -165,6 +167,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 34px;display:flex;gap:12p
 <div class="tags"><span>[ Reativa · por Dedikar IA ]</span><span class="am" id="kicker">[ Apresentação online ]</span></div>
 <h1>Veja ao vivo como trazer de volta <em class="g">quem já comprou de você.</em></h1>
 <p class="lead">Manutenção vencida, retorno esquecido, orçamento parado. Em uma hora, você vê a Reativa funcionando: o sistema que encontra esses clientes na sua carteira e conversa com cada um no WhatsApp, com a sua aprovação.</p>
+<p class="note" style="margin:-4px 0 14px">Da Dedikar IA, com sistemas e agentes que já rodam todos os dias em empresas de Pernambuco.</p>
 <ul class="quando" id="quando"><li>Quinta, 17 de dezembro</li><li>19h30 (Brasília)</li><li>Google Meet</li><li>Inscrição aberta</li></ul>
 <div class="cont" id="cont" aria-label="Contagem regressiva"><div><b id="cd">0</b><small>dias</small></div><div><b id="ch">0</b><small>horas</small></div><div><b id="cm">0</b><small>min</small></div></div>
 <div class="ctas"><a class="btn" href="#caixa" id="cta_cel">Quero participar ao vivo →</a><a class="btn alt" href="#como">Como funciona</a></div>
@@ -209,14 +212,14 @@ footer{border-top:1px solid var(--line);padding:24px 0 34px;display:flex;gap:12p
 <section id="m_insc">
 <div class="mono">[ Inscrição ]</div>
 <h2>Garanta o seu lugar</h2>
-<p>O link da sala chega no seu e-mail e no grupo do WhatsApp do evento.</p>
+<p>Leva 20 segundos. O link da sala chega no seu e-mail e no grupo do WhatsApp do evento.</p>
+<div class="bonus"><b>Bônus para inscritos:</b> o Checklist dos 5 vazamentos de receita, para você chegar na quinta já sabendo onde está o dinheiro parado.</div>
 <form id="fi" novalidate>
 <div class="f"><label for="i_nome">Seu nome</label><input id="i_nome" autocomplete="name"></div>
 <div class="g2"><div class="f"><label for="i_whats">WhatsApp com DDD</label><input id="i_whats" inputmode="tel" autocomplete="tel" placeholder="(81) 9xxxx-xxxx"></div>
 <div class="f"><label for="i_email">E-mail</label><input id="i_email" type="email" autocomplete="email"></div></div>
-<div class="g2"><div class="f"><label for="i_emp">Empresa</label><input id="i_emp" autocomplete="organization"></div>
-<div class="f"><label for="i_seg">Segmento</label><select id="i_seg"><option value="">Escolha</option><option>Climatização</option><option>Oficina mecânica</option><option>Estética</option><option>Pousada ou hotel</option><option>Energia solar</option><option>Outro serviço</option></select></div></div>
-<label class="ck"><input type="checkbox" id="i_ok"> Autorizo a Dedikar IA a falar comigo por e-mail e WhatsApp sobre a apresentação e a Reativa. Posso pedir para sair quando quiser.</label>
+<div class="f"><label>Seu segmento</label><input type="hidden" id="i_seg"><div class="chips" id="i_chips"><button type="button">Climatização</button><button type="button">Oficina mecânica</button><button type="button">Estética</button><button type="button">Pousada ou hotel</button><button type="button">Energia solar</button><button type="button">Outro serviço</button></div></div>
+<p class="note" style="margin:4px 0 12px">Ao se inscrever, você recebe o link da sala e os lembretes por e-mail e WhatsApp. Para sair, é só pedir.</p>
 <button class="btn full" id="i_btn">Quero participar ao vivo</button>
 <div class="err" id="i_err" role="alert"></div>
 </form>
@@ -231,6 +234,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 34px;display:flex;gap:12p
 <div class="stack">
 <a class="btn full zap" id="b_grupo" target="_blank" rel="noopener">Entrar no grupo do WhatsApp</a>
 <a class="btn full alt" id="b_agenda" target="_blank" rel="noopener">Salvar na minha agenda</a>
+<a class="btn full alt" href="/vazamentos.html" target="_blank" rel="noopener">Abrir o bônus: Checklist dos 5 vazamentos</a>
 </div>
 <p class="note" style="margin-top:14px">O e-mail de confirmação, com o link da sala, chega em alguns minutos. Se não aparecer, olhe a caixa de promoções.</p>
 </section>
@@ -325,7 +329,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 34px;display:flex;gap:12p
 <details><summary>Vai ter gravação?</summary><p>A gravação fica disponível por pouco tempo para os inscritos, no grupo do evento. O melhor é assistir ao vivo, porque as perguntas são respondidas na hora.</p></details>
 <details><summary>Preciso instalar alguma coisa?</summary><p>Não. É pelo Google Meet: abre no navegador do computador ou no aplicativo do celular.</p></details>
 <details><summary>Serve para o meu segmento?</summary><p>Serve para qualquer empresa que precisa trazer o cliente de volta: climatização, oficinas, estética, pousadas, energia solar e outros serviços com retorno, manutenção ou recompra.</p></details>
-<details><summary>Quanto custa a Reativa?</summary><p>Para os 50 fundadores: R$ 197 por mês nos 12 primeiros meses e, depois, R$ 297 por mês (preço de tabela). A ativação padrão da conta está incluída, sem taxa, e a conta vem com 1 usuário (usuário adicional: R$ 29,90 por mês). O 1º mês é pago por Pix na hora da reserva, e você pode cancelar sem multa. O WhatsApp é contratado e pago pela sua empresa.</p></details>
+<details><summary>Quanto custa a Reativa?</summary><p>O valor e as condições de cliente fundador são apresentados ao vivo, na quinta, 17/12. Quem estiver na sala recebe a condição da noite, que só vale para os presentes.</p></details>
 </div>
 </section>
 
@@ -386,13 +390,13 @@ setInterval(()=>{if(F==='venda')vagas()},60000);
 function enviar(p,isca,pagina,ok){
  const form=$(p==='i'?'fi':'fv'),btn=$(p+'_btn'),rot=btn.textContent;
  form.addEventListener('submit',ev=>{ev.preventDefault();const err=$(p+'_err');err.textContent='';
-  const nome=$(p+'_nome').value.trim(),email=$(p+'_email').value.trim().toLowerCase(),empresa=$(p+'_emp').value.trim(),seg=$(p+'_seg').value;let tel=$(p+'_whats').value.replace(/\D/g,'');
+  const nome=$(p+'_nome').value.trim(),email=$(p+'_email').value.trim().toLowerCase(),empresa=$(p+'_emp')?$(p+'_emp').value.trim():'',seg=$(p+'_seg').value;let tel=$(p+'_whats').value.replace(/\D/g,'');
   if(nome.length<2)return err.textContent='Escreva o seu nome.';
   if(tel.length<10||tel.length>13)return err.textContent='Coloque o WhatsApp com DDD.';
   if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email))return err.textContent='Confira o e-mail.';
-  if(empresa.length<2)return err.textContent='Diga o nome da empresa.';
+  if($(p+'_emp')&&empresa.length<2)return err.textContent='Diga o nome da empresa.';
   if(!seg)return err.textContent='Escolha o segmento.';
-  if(!$(p+'_ok').checked)return err.textContent='Marque a autorização para falarmos com você.';
+  if($(p+'_ok')&&!$(p+'_ok').checked)return err.textContent='Marque a autorização para falarmos com você.';
   if(tel.length<=11)tel='55'+tel;
   btn.disabled=true;btn.textContent='Enviando...';
   const extra={empresa,segmento:seg,produto_interesse:'Reativa',utm_source:ORIG.s,utm_medium:ORIG.m,utm_campaign:ORIG.c,pagina};
@@ -407,6 +411,7 @@ function enviar(p,isca,pagina,ok){
    else if(/limite/.test(t))err.textContent='Muitas inscrições agora. Tente de novo em alguns minutos ou chame no WhatsApp (81) 99439-8266.';
    else err.textContent='Não consegui enviar agora. Tente de novo ou chame no WhatsApp (81) 99439-8266.'})
   .finally(()=>{if(!btn.textContent.startsWith('Vagas')){btn.disabled=false;btn.textContent=rot}})})}
+document.querySelectorAll('#i_chips button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('#i_chips button').forEach(x=>x.classList.remove('on'));b.classList.add('on');$('i_seg').value=b.textContent}));
 enviar('i','AOVIVO','reativa-aovivo',n=>{$('nm').textContent=n+'.';mostra('m_ok');$('caixa').scrollIntoView({behavior:'smooth',block:'start'})});
 enviar('v','REATIVA','reativa-fundador',n=>{$('vnm').textContent=n+'.';mostra('m_vok');vagas()});
 }
