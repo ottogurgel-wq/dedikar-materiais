@@ -158,7 +158,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 34px;display:flex;gap:12p
 .agenda{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:48px;align-items:start;padding:64px 0 72px}
 .agenda h1{font-size:clamp(40px,5.4vw,68px);margin:20px 0 0}
 .aviso{margin:22px 0 0;padding:14px 16px;border-radius:14px;border:1px solid rgba(255,181,71,.35);background:rgba(255,181,71,.06);color:#f1e3c8;font-size:15px;line-height:1.5}
-.dias{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 8px;scrollbar-width:thin}
+.dias{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 8px;scrollbar-width:none}.dias::-webkit-scrollbar{display:none}
 .dias button,.horas button{font:inherit;cursor:pointer;color:var(--ink);background:rgba(255,255,255,.04);border:1px solid var(--line);transition:border-color .2s,background .2s}
 .dias button{flex:none;min-width:78px;border-radius:14px;padding:9px 10px;text-align:center;line-height:1.25}
 .dias button small{display:block;font:700 10px 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
@@ -180,7 +180,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 34px;display:flex;gap:12p
 <body>
 <div class="top"><div class="wrap">
 <a class="brand" href="https://dedikaria.com.br" aria-label="Dedikar IA, página inicial"><span class="logo" role="img" aria-label="Dedikar IA"></span><span><b>Dedikar <span>IA</span></b><small>Consultoria e sistemas inteligentes</small></span></a>
-<a class="btn sm" href="#caixa">Escolher horário <span class="lg">→</span></a>
+<a class="btn sm" href="#caixa" style="white-space:nowrap">Escolher horário <span class="lg">→</span></a>
 </div></div>
 
 <div class="wrap">
@@ -191,7 +191,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 34px;display:flex;gap:12p
 <p class="lead">Em 40 minutos, pelo Google Meet, a gente entende o momento do seu negócio e mostra, na prática, onde a tecnologia ajuda a vender mais, reduzir custos e ganhar tempo.</p>
 <p class="aviso">A apresentação coletiva de 17/12 não vai acontecer. No lugar dela, estamos fazendo conversas individuais: você escolhe o dia e o horário aqui ao lado.</p>
 <ul class="pts">
-<li><span class="n">01</span><span><b>Diagnóstico rápido do momento.</b> Vendas, atendimento, gestão e onde o trabalho repetido toma o tempo da equipe.</span></li>
+<li><span class="n">01</span><span><b>Entendemos o momento da empresa.</b> Vendas, atendimento, gestão e onde o trabalho repetido toma o tempo da equipe.</span></li>
 <li><span class="n">02</span><span><b>Soluções na tela.</b> Comercial, recuperação de clientes da carteira, gestão e automação, com exemplos do seu segmento.</span></li>
 <li><span class="n">03</span><span><b>Próximo passo claro.</b> Você sai sabendo por onde começar e o que faz sentido para a sua empresa.</span></li>
 </ul>
