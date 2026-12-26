@@ -10,7 +10,7 @@
 .rq-selo{display:inline-flex;align-items:center;gap:10px;margin:28px 0 0;padding:10px 16px;border-radius:999px;border:1px solid rgba(61,220,151,.45);background:rgba(61,220,151,.08);color:#c7f5df;font-weight:600}
 .rq-dot{width:9px;height:9px;border-radius:50%;background:#3ddc97;box-shadow:0 0 0 0 rgba(61,220,151,.6);animation:rqP 1.8s infinite}
 @keyframes rqP{70%{box-shadow:0 0 0 9px rgba(61,220,151,0)}}
-.rq-box{position:relative;border-radius:22px;padding:28px;background:rgba(14,17,25,.88);border:1px solid rgba(56,217,236,.28);box-shadow:0 30px 90px rgba(0,0,0,.5)}
+.rq-box{scroll-margin-top:150px;position:relative;border-radius:22px;padding:28px;background:rgba(14,17,25,.88);border:1px solid rgba(56,217,236,.28);box-shadow:0 30px 90px rgba(0,0,0,.5)}
 .rq-h{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:34px;line-height:1.05;margin:10px 0 0;color:#fff}
 .rq-sub{color:#a9abb7;margin:8px 0 18px;font-size:15px}
 .rq-f{margin-bottom:14px}
